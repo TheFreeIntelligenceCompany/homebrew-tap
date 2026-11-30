@@ -1,8 +1,18 @@
-# Homebrew Tap for Verso
+# The Free Intelligence Company Homebrew Tap
 
-Official Homebrew tap for [Verso](https://github.com/TheFreeIntelligenceCompany/verso) — a high-density copy-on-write OS sandbox engine for AI coding agents.
+## Typo
 
-## Install
+[Typo](https://github.com/TheFreeIntelligenceCompany/typo) is a fast, standalone Rust coding-agent harness. The formula is `typo-code`; the command is `typo`.
+
+```sh
+brew install TheFreeIntelligenceCompany/tap/typo-code
+```
+
+Prebuilt for Apple Silicon macOS and Linux (x86-64 and ARM64).
+
+## Verso
+
+[Verso](https://github.com/TheFreeIntelligenceCompany/verso) is a high-density copy-on-write OS sandbox engine for AI coding agents.
 
 ```sh
 brew install TheFreeIntelligenceCompany/tap/verso
