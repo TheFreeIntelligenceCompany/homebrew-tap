@@ -1,13 +1,13 @@
 class Bloodtype < Formula
   desc "Fast, standalone coding-agent harness in Blood with hardware-verified private models"
   homepage "https://thefreeintelligencecompany.github.io/bloodtype/"
-  version "0.1.55"
+  version "0.1.56"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/TheFreeIntelligenceCompany/bloodtype/releases/download/v0.1.55/bloodtype-0.1.55-darwin-arm64.tar.gz"
-      sha256 "f03dcb42879e21c2134080a50210398e9ee05f81f17a6a71d1735592e60c36a2"
+      url "https://github.com/TheFreeIntelligenceCompany/bloodtype/releases/download/v0.1.56/bloodtype-0.1.56-darwin-arm64.tar.gz"
+      sha256 "2ce0fa0a1ad3eb9fae742f268d101700162ce841aeee3224d1b9369b3f2aceea"
     end
   end
 
